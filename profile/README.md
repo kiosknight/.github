@@ -1,1 +1,1 @@
-KioskKnight is an open-source Android kiosk mode app that locks any tablet into a single app or URL — planned free for your first tablet. Learn more at [kiosknight.com](https://kiosknight.com). Download links for Google Play and GitHub Releases will be added here once they are live.
+KioskKnight is a free, open-source Android kiosk mode app that locks any tablet into a single app or URL. Learn more at [kiosknight.com](https://kiosknight.com). Download links for Google Play and GitHub Releases will be added here once they are live.
